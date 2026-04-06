@@ -1,2 +1,9 @@
-# Diplom
-My_diplom_thesis
+# Дипломная работа, автор: Кожемякин С.А
+
+## Шаблон для автоматизации тестирования на python
+
+### Стек:
+-pytest
+-selenium
+-requests
+
