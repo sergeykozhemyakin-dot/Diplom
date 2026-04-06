@@ -3,14 +3,16 @@
 ## Шаблон для автоматизации тестирования на python
 
 ### Стек:
-  -pytest
-  -selenium
-  -requests
-  -allure
+ - pytest
+ - selenium
+ - requests
+ - allure
 
 ### Структура:
  - ./тесты
  - ./api
+ - ./ui
+
 
 
 ###  Полезные ссылки:
