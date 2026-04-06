@@ -3,15 +3,15 @@
 ## Шаблон для автоматизации тестирования на python
 
 ### Стек:
- -pytest
- -selenium
- -requests
- -allure
+  -pytest
+  -selenium
+  -requests
+  -allure
 
 ### Структура:
  - ./тесты
  - ./api
- - 
+
 
 ###  Полезные ссылки:
  -[Генератор фалов .gitignore](https://www.toptal.com/developers/gitignore)
