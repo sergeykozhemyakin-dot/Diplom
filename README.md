@@ -15,8 +15,8 @@
 
 
 
-###  Полезные ссылки:
- -[Ссылка на финальный проект по ручному тестировани}](https://study-11.yonote.ru/share/dbc1ec2b-de44-4dbd-a64e-deb12570daf0)
+###  Полезные ссылки:                                                                                                                                                                           
+ -[Ссылка на финальный проект по ручному тестированию](https://study-11.yonote.ru/share/dbc1ec2b-de44-4dbd-a64e-deb12570daf0)
  -[Генератор фалов .gitignore](https://www.toptal.com/developers/gitignore)
 
 
